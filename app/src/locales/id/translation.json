@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "topics": "Topik",
+    "quizzes": "Kuis",
+    "experiments": "Eksperimen",
+    "simulations": "Simulasi",
+    "startExploring": "Mulai Jelajahi",
+    "browseTopics": "Jelajahi Topik",
+    "bookmarks": "Markah"
+  },
+  "hero": {
+    "eyebrow": "Sainspedia",
+    "title": "Sains, dipermudah.",
+    "subtitle": "Jelajahi artikel, kuis, eksperimen, dan simulasi—dibuat untuk pelajar, guru, dan mereka yang ingin tahu.",
+    "ctaPrimary": "Mulai menjelajah",
+    "ctaSecondary": "Jelajahi topik"
+  },
+  "categories": {
+    "title": "Jelajahi berdasarkan topik",
+    "physics": {
+      "title": "Fisika",
+      "description": "Gaya, gerak, energi, dan hukum alam."
+    },
+    "biology": {
+      "title": "Biologi",
+      "description": "Kehidupan, ekosistem, genetika, dan evolusi."
+    },
+    "chemistry": {
+      "title": "Kimia",
+      "description": "Unsur, reaksi, dan tabel periodik."
+    },
+    "astronomy": {
+      "title": "Astronomi",
+      "description": "Planet, bintang, dan kisah alam semesta."
+    },
+    "explore": "Jelajahi"
+  },
+  "featured": {
+    "eyebrow": "Artikel unggulan",
+    "title": "Bagaimana vaksin melatih sistem kekebalan tubuhmu?",
+    "description": "Panduan langkah demi langkap tentang apa yang terjadi di dalam tubuhmu setelah vaksinasi—dan mengapa itu penting bagi semua orang.",
+    "cta": "Baca artikel",
+    "meta": "8 menit baca • Kedokteran + Biologi"
+  },
+  "quiz": {
+    "eyebrow": "Kuis cepat",
+    "question": "Gas apa yang dilepaskan tumbuhan selama fotosintesis?",
+    "options": ["Oksigen", "Karbon dioksida", "Nitrogen", "Hidrogen"],
+    "cta": "Periksa jawaban",
+    "helper": "Bingung? Baca ringkasan fotosintesis dulu.",
+    "correct": "Benar! Tumbuhan melepaskan oksigen selama fotosintesis.",
+    "incorrect": "Belum tepat. Tumbuhan melepaskan oksigen selama fotosintesis.",
+    "selectFirst": "Pilih jawaban terlebih dahulu!"
+  },
+  "experiments": {
+    "title": "Coba sebuah eksperimen",
+    "subtitle": "Panduan langkah demi langkah yang bisa kamu lakukan di rumah—dengan bahan sehari-hari.",
+    "circuit": {
+      "title": "Buat rangkaian sederhana",
+      "description": "Baterai, foil, dan bola lampu. Itu saja yang kamu butuhkan untuk menyalakannya."
+    },
+    "rocket": {
+      "title": "Buat roket soda kue",
+      "description": "Reaksi kimia cepat meluncurkan 'roket' dari wadah film."
+    },
+    "start": "Mulai eksperimen"
+  },
+  "simulation": {
+    "eyebrow": "Simulasi",
+    "title": "Tata Surya dalam Gerak",
+    "description": "Saksikan orbit, kecepatan, dan musim berubah secara real-time. Sesuaikan tanggal untuk melihat posisi setiap planet.",
+    "launch": "Luncurkan simulasi",
+    "viewAll": "Lihat semua simulasi",
+    "solarSystem": {
+      "title": "Tata Surya Interaktif",
+      "subtitle": "Kendalikan simulasi",
+      "speed": "Kecepatan Orbit",
+      "showOrbits": "Tampilkan Orbit",
+      "showLabels": "Tampilkan Label",
+      "pause": "Jeda",
+      "play": "Putar",
+      "reset": "Atur Ulang",
+      "zoomIn": "Perbesar",
+      "zoomOut": "Perkecil",
+      "planetInfo": "Informasi Planet",
+      "distance": "Jarak dari Matahari",
+      "orbitalPeriod": "Periode Orbit",
+      "temperature": "Suhu",
+      "moons": "Bulan"
+    }
+  },
+  "nasa": {
+    "title": "Gambar Astronomi Hari Ini",
+    "poweredBy": "Didukung oleh NASA API",
+    "loading": "Memuat konten NASA...",
+    "viewFull": "Lihat gambar penuh",
+    "credit": "Kredit"
+  },
+  "discovery": {
+    "eyebrow": "Tahukah kamu?",
+    "title": "Gurita memiliki tiga jantung.",
+    "description": "Dua memompa darah ke insang, dan satu memompa ke seluruh tubuh. Saat berenang, jantung yang mengirim darah ke tubuh sebenarnya berhenti berdetak.",
+    "cta": "Jelajahi biologi laut"
+  },
+  "newsletter": {
+    "title": "Dapatkan wawasan sains setiap minggu.",
+    "subtitle": "Tanpa spam. Hanya penjelasan singkat, sumber daya, dan pertanyaan untuk dibagikan.",
+    "placeholder": "Alamat email",
+    "button": "Berlangganan",
+    "microcopy": "Bergabung dengan 12.000+ pelajar.",
+    "explore": {
+      "title": "Jelajahi sekarang",
+      "articles": "Artikel",
+      "quizzes": "Kuis",
+      "experiments": "Eksperimen",
+      "simulations": "Simulasi",
+      "teaching": "Panduan mengajar"
+    },
+    "success": "Terima kasih telah berlangganan!",
+    "error": "Masukkan alamat email yang valid"
+  },
+  "footer": {
+    "title": "Siap menjelajah?",
+    "subtitle": "Pilih topik, coba kuis, atau selami artikel.",
+    "ctaPrimary": "Mulai menjelajah",
+    "ctaSecondary": "Lihat semua topik",
+    "copyright": "© {{year}} Sainspedia",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "contact": "Kontak"
+  },
+  "search": {
+    "placeholder": "Cari topik, artikel, eksperimen...",
+    "button": "Cari",
+    "searching": "Mencari...",
+    "results": "{{count}} hasil ditemukan",
+    "noResults": "Tidak ada hasil",
+    "popular": "Pencarian populer",
+    "filterByCategory": "Filter berdasarkan kategori",
+    "localTopics": "Topik Lokal",
+    "fromWikipedia": "Dari Wikipedia",
+    "nasaImages": "Gambar NASA",
+    "chemicalCompounds": "Senyawa Kimia",
+    "speciesBiology": "Spesies & Biologi",
+    "apiLoading": "Mencari sumber online...",
+    "viewExternal": "Buka sumber",
+    "noApiResults": "Tidak ada hasil online",
+    "pressEsc": "Tekan ESC untuk menutup",
+    "topicsAvailable": "{{count}}+ topik tersedia",
+    "categories": {
+      "general": "Umum",
+      "physics": "Fisika",
+      "biology": "Biologi",
+      "chemistry": "Kimia",
+      "astronomy": "Astronomi",
+      "earthScience": "Ilmu Bumi",
+      "geology": "Geologi & Seismologi",
+      "oceanography": "Oseanografi",
+      "environment": "Lingkungan",
+      "climate": "Iklim",
+      "technology": "Teknologi",
+      "mathematics": "Matematika",
+      "medicine": "Kedokteran",
+      "energy": "Energi",
+      "health": "Kesehatan & Farmasi",
+      "biodiversity": "Keanekaragaman Hayati"
+    }
+  },
+  "article": {
+    "back": "Kembali",
+    "share": "Bagikan",
+    "bookmark": "Bookmark",
+    "bookmarkAdded": "Ditambahkan ke bookmark",
+    "bookmarkRemoved": "Dihapus dari bookmark",
+    "linkCopied": "Tautan disalin ke clipboard!",
+    "source": "Sumber",
+    "lastUpdated": "Terakhir Diperbarui",
+    "readingLevel": "Tingkat Baca",
+    "intermediate": "Menengah",
+    "relatedResearch": "Penelitian Terkait",
+    "readFull": "Baca artikel lengkap di Wikipedia",
+    "quickFacts": "Fakta Cepat",
+    "notFound": {
+      "title": "Artikel tidak ditemukan",
+      "description": "Kami tidak dapat menemukan artikel dengan judul tersebut.",
+      "cta": "Kembali ke beranda"
+    }
+  },
+  "bookmarks": {
+    "title": "Bookmark Saya",
+    "subtitle": "Artikel yang kamu simpan untuk nanti.",
+    "empty": "Belum ada bookmark",
+    "emptyDescription": "Artikel yang kamu bookmark akan muncul di sini.",
+    "remove": "Hapus",
+    "savedOn": "Disimpan pada",
+    "articlesCount": "{{count}} artikel tersimpan"
+  },
+  "topics": {
+    "title": "Jelajahi Berdasarkan Topik",
+    "subtitle": "Jelajahi {{count}}+ topik sains di {{categories}} kategori.",
+    "searchPlaceholder": "Cari topik...",
+    "all": "Semua",
+    "topicsFound": "{{count}} topik ditemukan",
+    "noResults": "Tidak ada topik yang cocok.",
+    "noResultsDescription": "Coba kata kunci lain atau hapus filter."
+  },
+  "experimentDialog": {
+    "difficulty": "Tingkat Kesulitan",
+    "duration": "Durasi",
+    "materials": "Bahan yang dibutuhkan",
+    "safetyNote": "Catatan keamanan",
+    "steps": "Langkah-langkah",
+    "step": "Langkah {{number}}",
+    "tip": "Tips",
+    "easy": "Mudah",
+    "medium": "Sedang",
+    "hard": "Sulit"
+  },
+  "language": {
+    "title": "Bahasa",
+    "en": "English",
+    "id": "Bahasa Indonesia"
+  },
+  "theme": {
+    "title": "Tema",
+    "light": "Terang",
+    "dark": "Gelap",
+    "auto": "Otomatis"
+  }
+}

@@ -1,0 +1,16 @@
+SAINSPEDIA TEST REPORT
+==================================================
+
+Total Tests: 13
+Passed: 8
+Failed: 5
+Success Rate: 61.5%
+
+By Category:
+A1: 3/4
+A2: 2/2
+A3: 1/1
+E1: 0/1
+A4: 1/1
+D1: 0/1
+B1: 1/3

@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Home",
+    "topics": "Topics",
+    "quizzes": "Quizzes",
+    "experiments": "Experiments",
+    "simulations": "Simulations",
+    "startExploring": "Start Exploring",
+    "browseTopics": "Browse Topics",
+    "bookmarks": "Bookmarks"
+  },
+  "hero": {
+    "eyebrow": "Sainspedia",
+    "title": "Science, made simple.",
+    "subtitle": "Explore articles, quizzes, experiments, and simulations—built for learners, teachers, and the endlessly curious.",
+    "ctaPrimary": "Start exploring",
+    "ctaSecondary": "Browse by topic"
+  },
+  "categories": {
+    "title": "Browse by topic",
+    "physics": {
+      "title": "Physics",
+      "description": "Forces, motion, energy, and the laws of nature."
+    },
+    "biology": {
+      "title": "Biology",
+      "description": "Life, ecosystems, genetics, and evolution."
+    },
+    "chemistry": {
+      "title": "Chemistry",
+      "description": "Elements, reactions, and the periodic table."
+    },
+    "astronomy": {
+      "title": "Astronomy",
+      "description": "Planets, stars, and the story of the universe."
+    },
+    "explore": "Explore"
+  },
+  "featured": {
+    "eyebrow": "Featured article",
+    "title": "How do vaccines train your immune system?",
+    "description": "A step-by-step look at what happens inside your body after a vaccine—and why it matters for everyone.",
+    "cta": "Read the article",
+    "meta": "8 min read • Medicine + Biology"
+  },
+  "quiz": {
+    "eyebrow": "Quick quiz",
+    "question": "Which gas do plants release during photosynthesis?",
+    "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"],
+    "cta": "Check answer",
+    "helper": "Stuck? Read the photosynthesis summary first.",
+    "correct": "Correct! Plants release oxygen during photosynthesis.",
+    "incorrect": "Not quite. Plants release oxygen during photosynthesis.",
+    "selectFirst": "Please select an answer first!"
+  },
+  "experiments": {
+    "title": "Try an experiment",
+    "subtitle": "Step-by-step guides you can do at home—with everyday materials.",
+    "circuit": {
+      "title": "Build a simple circuit",
+      "description": "Battery, foil, and a bulb. That's all you need to light it up."
+    },
+    "rocket": {
+      "title": "Make a baking-soda rocket",
+      "description": "A quick chemical reaction launches a film-canister 'rocket.'"
+    },
+    "start": "Start experiment"
+  },
+  "simulation": {
+    "eyebrow": "Simulation",
+    "title": "Solar System in Motion",
+    "description": "Watch orbits, speeds, and seasons change in real time. Adjust the date to see where each planet sits.",
+    "launch": "Launch simulation",
+    "viewAll": "View all simulations",
+    "solarSystem": {
+      "title": "Interactive Solar System",
+      "subtitle": "Control the simulation",
+      "speed": "Orbit Speed",
+      "showOrbits": "Show Orbits",
+      "showLabels": "Show Labels",
+      "pause": "Pause",
+      "play": "Play",
+      "reset": "Reset",
+      "zoomIn": "Zoom In",
+      "zoomOut": "Zoom Out",
+      "planetInfo": "Planet Information",
+      "distance": "Distance from Sun",
+      "orbitalPeriod": "Orbital Period",
+      "temperature": "Temperature",
+      "moons": "Moons"
+    }
+  },
+  "nasa": {
+    "title": "Astronomy Picture of the Day",
+    "poweredBy": "Powered by NASA API",
+    "loading": "Loading NASA content...",
+    "viewFull": "View full image",
+    "credit": "Credit"
+  },
+  "discovery": {
+    "eyebrow": "Did you know?",
+    "title": "Octopuses have three hearts.",
+    "description": "Two pump blood to the gills, and one pumps it to the rest of the body. When they swim, the heart that delivers blood to the body actually stops beating.",
+    "cta": "Explore marine biology"
+  },
+  "newsletter": {
+    "title": "Get one science insight a week.",
+    "subtitle": "No spam. Just a short explanation, a resource, and a question to share.",
+    "placeholder": "Email address",
+    "button": "Subscribe",
+    "microcopy": "Join 12,000+ learners.",
+    "explore": {
+      "title": "Explore now",
+      "articles": "Articles",
+      "quizzes": "Quizzes",
+      "experiments": "Experiments",
+      "simulations": "Simulations",
+      "teaching": "Teaching guides"
+    },
+    "success": "Thank you for subscribing!",
+    "error": "Please enter a valid email address"
+  },
+  "footer": {
+    "title": "Ready to explore?",
+    "subtitle": "Pick a topic, try a quiz, or dive into an article.",
+    "ctaPrimary": "Start exploring",
+    "ctaSecondary": "View all topics",
+    "copyright": "© {{year}} Sainspedia",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact"
+  },
+  "search": {
+    "placeholder": "Search topics, articles, experiments...",
+    "button": "Search",
+    "searching": "Searching...",
+    "results": "{{count}} results found",
+    "noResults": "No results found",
+    "popular": "Popular searches",
+    "filterByCategory": "Filter by category",
+    "localTopics": "Local Topics",
+    "fromWikipedia": "From Wikipedia",
+    "nasaImages": "NASA Images",
+    "chemicalCompounds": "Chemical Compounds",
+    "speciesBiology": "Species & Biology",
+    "apiLoading": "Searching online sources...",
+    "viewExternal": "Open source",
+    "noApiResults": "No online results found",
+    "pressEsc": "Press ESC to close",
+    "topicsAvailable": "{{count}}+ topics available",
+    "categories": {
+      "general": "General",
+      "physics": "Physics",
+      "biology": "Biology",
+      "chemistry": "Chemistry",
+      "astronomy": "Astronomy",
+      "earthScience": "Earth Science",
+      "geology": "Geology & Seismology",
+      "oceanography": "Oceanography",
+      "environment": "Environment",
+      "climate": "Climate",
+      "technology": "Technology",
+      "mathematics": "Mathematics",
+      "medicine": "Medicine",
+      "energy": "Energy",
+      "health": "Health & Pharma",
+      "biodiversity": "Biodiversity"
+    }
+  },
+  "article": {
+    "back": "Back",
+    "share": "Share",
+    "bookmark": "Bookmark",
+    "bookmarkAdded": "Added to bookmarks",
+    "bookmarkRemoved": "Removed from bookmarks",
+    "linkCopied": "Link copied to clipboard!",
+    "source": "Source",
+    "lastUpdated": "Last Updated",
+    "readingLevel": "Reading Level",
+    "intermediate": "Intermediate",
+    "relatedResearch": "Related Research",
+    "readFull": "Read full article on Wikipedia",
+    "quickFacts": "Quick Facts",
+    "notFound": {
+      "title": "Article not found",
+      "description": "We couldn't find an article with that title.",
+      "cta": "Go back home"
+    }
+  },
+  "bookmarks": {
+    "title": "My Bookmarks",
+    "subtitle": "Articles you've saved for later.",
+    "empty": "No bookmarks yet",
+    "emptyDescription": "Articles you bookmark will appear here.",
+    "remove": "Remove",
+    "savedOn": "Saved on",
+    "articlesCount": "{{count}} article(s) saved"
+  },
+  "topics": {
+    "title": "Browse by Topic",
+    "subtitle": "Explore {{count}}+ science topics across {{categories}} categories.",
+    "searchPlaceholder": "Search topics...",
+    "all": "All",
+    "topicsFound": "{{count}} topics found",
+    "noResults": "No topics match your search.",
+    "noResultsDescription": "Try a different keyword or clear the filter."
+  },
+  "experimentDialog": {
+    "difficulty": "Difficulty",
+    "duration": "Duration",
+    "materials": "Materials needed",
+    "safetyNote": "Safety note",
+    "steps": "Steps",
+    "step": "Step {{number}}",
+    "tip": "Tip",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "language": {
+    "title": "Language",
+    "en": "English",
+    "id": "Bahasa Indonesia"
+  },
+  "theme": {
+    "title": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "auto": "Auto"
+  }
+}
